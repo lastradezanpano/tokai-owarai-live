@@ -1,98 +1,8 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-11-28",
-      "title": "UDE-DA-MESHI",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/70368/55360"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "あっちこっちカンパニ～＜愛知公演＞",
-      "venue": "御園座",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/56544/46638"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "なごよしツーマン",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/70354/55340"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "デルマパンゲの((巨爆笑))ツアー2026・・・",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/59309/48055"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "トータルテンボス全国漫才ツアー2026「ニコイチ」in愛知",
-      "venue": "御園座",
-      "city": "名古屋市",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/57969/47705"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "ピンネタは楽しいよライブ！",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/70356/55341"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "三代目林家菊丸独演会2026～上方人情噺の世界～",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/66553/52906"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "兵動大樹のおしゃべり大好き。48",
-      "venue": "御園座",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/54544/45117"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "冬の新作コレクション",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/70355/55342"
-    },
     {
       "date": "2026-11-29",
       "title": "爆笑!お笑いエンタメライブ",
@@ -469,7 +379,7 @@
       "venue": "名古屋TOKUZO",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "eplus_aichi",
       "url": "https://eplus.jp/sf/detail/0527700002-P0030059P021001"
     },
