@@ -1,38 +1,8 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-11-29",
-      "title": "爆笑!お笑いエンタメライブ",
-      "venue": "ぎふしんフォーラム",
-      "city": "",
-      "pref": "岐阜",
-      "status": "unknown",
-      "src": "bushikaku_chubu",
-      "url": "https://www.bushikaku.net/expedition/play/show/detail/266034-0001/266034-0044/"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "アインシュタイン15周年ツアー「ゲストシュタインin名古屋」",
-      "venue": "御園座",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/60308/49250"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "兵動大樹のおしゃべり大好き。48",
-      "venue": "御園座",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/54544/45118"
-    },
     {
       "date": "2026-12-01",
       "title": "おかんとオフ会 ～ちょっぴりよばれさせてもらお～",
