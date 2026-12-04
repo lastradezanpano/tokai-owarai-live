@@ -1,18 +1,8 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-03",
-      "title": "年末恒例大爆笑大会　よしもと爆笑公演・・・",
-      "venue": "御園座",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/71306/56221"
-    },
     {
       "date": "2026-12-04",
       "title": "年末恒例大爆笑大会　よしもと爆笑公演・・・",
@@ -402,6 +392,16 @@
       "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/62951/50622"
+    },
+    {
+      "date": "2027-03-13",
+      "title": "抽選 清水ミチコ",
+      "venue": "愛知県芸術劇場 大ホール",
+      "city": "",
+      "pref": "愛知",
+      "status": "open",
+      "src": "eplus_aichi",
+      "url": "https://eplus.jp/sf/detail/0084810001-P0030397P021001"
     },
     {
       "date": "2027-03-14",
