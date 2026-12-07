@@ -1,78 +1,8 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-06",
-      "title": "#むかいの集い方 Vol.6",
-      "venue": "Zepp Nagoya",
-      "city": "",
-      "pref": "愛知",
-      "status": "unknown",
-      "src": "yoshimoto_live",
-      "url": "https://live.yoshimoto.co.jp/live/live-33669/"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "UDE-DA-MESHI～漫才・コント・ピン芸・モノマネ・パフォーマンス・なんで...（16:45開演）",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-7.html"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "UDE-DA-MESHI～漫才・コント・ピン芸・モノマネ・パフォーマンス・なんで...（18:30開演）",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-8.html"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "ごきもり2～なんか5期生がもりあがるやつ～",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-6.html"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "なごよしネクストバトル",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-4.html"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "なごよし新ネタ学校 ～テーマ：ペット～",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-5.html"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "年末恒例大爆笑大会　よしもと爆笑公演・・・",
-      "venue": "御園座",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/71306/56219"
-    },
     {
       "date": "2026-12-11",
       "title": "UDE-DA-MESHI～漫才・コント・ピン芸・モノマネ・パフォーマンス・なんで...",
@@ -345,17 +275,17 @@
     },
     {
       "date": "2027-03-14",
-      "title": "清水ミチコ",
-      "venue": "愛知県芸術劇場大ホール",
+      "title": "抽選 清水ミチコ",
+      "venue": "愛知県芸術劇場 大ホール",
       "city": "",
       "pref": "愛知",
-      "status": "unknown",
-      "src": "bushikaku_chubu",
-      "url": "https://www.bushikaku.net/expedition/concert/show/detail/008481-0001/008481-0384/"
+      "status": "open",
+      "src": "eplus_aichi",
+      "url": "https://eplus.jp/sf/detail/0084810001-P0030384P021001"
     },
     {
       "date": "2027-04-24",
-      "title": "鬼暴!! ものまねLIVE",
+      "title": "鬼爆!! ものまねLIVE",
       "venue": "刈谷市総合文化センター 大ホール",
       "city": "",
       "pref": "愛知",
