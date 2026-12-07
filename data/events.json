@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-07",
-  "last_updated_note": "FANYチケットを手動で更新（2026-12-07取得）",
+  "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
     {
@@ -292,16 +292,6 @@
       "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/74416/56731"
-    },
-    {
-      "date": "2027-01-16",
-      "title": "先着 バッテリィズ寺家の三重っぱりフェス",
-      "venue": "津市産業･スポーツセンター サオリーナ",
-      "city": "",
-      "pref": "三重",
-      "status": "open",
-      "src": "eplus_mie",
-      "url": "https://eplus.jp/sf/detail/4627490001-P0030001P021001"
     },
     {
       "date": "2027-01-17",
