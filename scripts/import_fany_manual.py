@@ -32,6 +32,11 @@ KEEP_SOURCES = {"fany_ticket", "eplus_aichi", "eplus_gifu", "eplus_mie"}
 def main() -> None:
     today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
     manual = json.loads(MANUAL_PATH.read_text(encoding="utf-8"))
+    total = sum(len(v) for v in manual.get("performances", {}).values())
+    if total == 0:
+        # 読み取りに失敗した(PCからも拒否された等)可能性が高い。既存のFANY分を
+        # 消さないよう、何も変更せずに終了する。
+        sys.exit("FANYの読み取り結果が0件のため反映を中止しました（既存データは変更していません）")
     data = json.loads(u.EVENTS_PATH.read_text(encoding="utf-8"))
     existing = data["events"]
     old_cities = {
