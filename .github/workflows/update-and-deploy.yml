@@ -63,7 +63,7 @@ jobs:
               gh issue edit "$NUM" --body-file alert.md
             fi
           elif [ -n "$NUM" ]; then
-            gh issue close "$NUM" --comment "全ての情報源の取得が復旧したため、自動で閉じました。"
+            gh issue close "$NUM" --comment "通知の条件に当てはまる情報源がなくなったため、自動で閉じました（FANYは手動更新で補っています）。"
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -667,6 +667,13 @@ async function showScrapeStatus(){
       const h = (st.history || {})[label] || {};
       const li = document.createElement('li');
       let state;
+      const manual = (st.manual || {})[label];
+      if(!info.ok && manual){
+        // FANYはクラウドから取得できないため、PCのブラウザで手動更新している
+        li.innerHTML = `<b>${label}</b><span class="ok">手動で更新</span>（${manual.count}件）<br>最後に更新した日：${fmt(manual.date)}`;
+        list.appendChild(li);
+        return;
+      }
       if(info.ok){
         state = `<span class="ok">取得OK</span>（${info.count}件）`;
       }else if(String(info.error||'').startsWith('自動化を断念')){

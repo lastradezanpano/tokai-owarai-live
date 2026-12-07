@@ -30,6 +30,7 @@ GitHubリポジトリ: https://github.com/lastradezanpano/tokai-owarai-live
 
 - **自動更新される**（`scripts/update_events.py`が毎日実行）:
   - **FANYチケット（吉本興業公式）**: 公開検索API（`ticket.fany.lol/search/event_more`）から直接取得。`src: "fany_ticket"`。**2026-10-22以降はHTTP 403（アクセス拒否）で失敗し続けている。** 同サイトのFAQページは見られるのに検索部分だけが拒否されるため、FANY側が意図的に機械的な取得を止めたと判断し、ブラウザを装って回避することはしない方針（2026-11-25）。代わりに下の名古屋よしもと・よしもとライブで補う。
+    - **手動更新（2026-12-07〜）**: ユーザーのPCのブラウザで普通に表示した場合は検索結果が出る（クラウドからのアクセスだけが拒否されている）ため、ユーザーが依頼したときに、Claudeが内蔵ブラウザで `https://ticket.fany.lol/search/event?keywords=&from=&to=&prefectures=23&genre=30&search_type=form`（岐阜21・三重24も）を開き、「もっと見る」と同じ `search/event_more` を人の操作程度の間隔（1.5秒）で読んで `data/fany_manual.json` に保存する。その後 `python scripts/import_fany_manual.py` で events.json に反映（FANY分を入れ替え、他の情報源の重複を整理）。毎日の自動更新は FANY 分を保持し、`scrape_status.json` の `manual.FANY` を引き継ぐ。手動更新から14日以上たつとIssueで更新を促す。毎日の自動スケジュール化はしない（FANYがクラウドからの自動取得を望んでいないため）。
   - **名古屋よしもと（公式）**: `nagoya.yoshimoto.co.jp/schedule/` のHTMLに当月〜翌月の公演（公演日・公演名・[会場]・[時間]）が全件入っている。`src: "nagoya_yoshimoto"`。販売状況は載っていないため `status: unknown`。会場名から三重・岐阜を判定し、当てはまらなければ愛知とする。同日同名の公演は開演時刻を公演名に付けて区別する。
   - **よしもとライブ（公式）**: `live.yoshimoto.co.jp/?pref=23&ym=&s=`（21=岐阜、24=三重）の検索結果から公演ページを集め、各ページの「公演日程」「会場」欄を読む。`src: "yoshimoto_live"`。単独公演ページは確実に読めるが、全国ツアーのページは書き方が公演ごとに違うため、【愛知】＜愛知公演＞●…愛知…のような見出しの直後に日付があるものだけを採用し、読み取れないものは掲載しない（日付を推測で載せないため）。読み取れなかったページ数は `scrape_status.json` の `unparsed_pages` に記録。
   - 両サイトとも robots.txt で対象ページは制限されておらず、吉本興業サイトのチケット約款等にも自動取得の禁止規定は見当たらなかった（2026-11-25確認）。正直なUser-Agentを名乗り、リクエスト間隔を1.5秒空けている。

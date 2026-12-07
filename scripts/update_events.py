@@ -914,6 +914,9 @@ STATUS_PATH = ROOT / "data" / "scrape_status.json"
 ALERT_PATH = ROOT / "alert.md"
 ALERT_DAYS = 3
 NOT_MONITORED = {"ローソンチケット"}  # 自動化を断念済みのため通知対象外
+# FANYは2026-12-07から手動更新(scripts/import_fany_manual.py)で補っている。
+# 手動更新がこの日数以内なら自動取得の失敗は通知せず、空いたら更新を促す。
+MANUAL_REMIND_DAYS = 14
 
 
 def write_status(today: str, diagnostics: dict, merged_notes: list[str]) -> None:
@@ -936,35 +939,53 @@ def write_status(today: str, diagnostics: dict, merged_notes: list[str]) -> None
     STATUS_PATH.write_text(
         json.dumps(
             {"checked_at": today, "sources": diagnostics,
-             "merged_due_to_drop": merged_notes, "history": history},
+             "merged_due_to_drop": merged_notes, "history": history,
+             # 手動更新の記録(import_fany_manual.pyが書く)は毎日引き継ぐ
+             "manual": previous.get("manual", {})},
             ensure_ascii=False, indent=2,
         ) + "\n",
         encoding="utf-8",
     )
 
+    manual = previous.get("manual", {})
+    stale_manual = []
+    for label, m in manual.items():
+        age = (datetime.fromisoformat(today) - datetime.fromisoformat(m["date"])).days
+        if history.get(label, {}).get("fail_streak", 0) and age >= MANUAL_REMIND_DAYS:
+            stale_manual.append((label, m, age))
     failing = [
         (label, h) for label, h in history.items()
-        if label not in NOT_MONITORED and h["fail_streak"] >= ALERT_DAYS
+        if label not in NOT_MONITORED and label not in manual
+        and h["fail_streak"] >= ALERT_DAYS
     ]
-    if not failing:
+    if not failing and not stale_manual:
         if ALERT_PATH.exists():
             ALERT_PATH.unlink()
         return
-    lines = [
-        "東海お笑いライブ帳の自動更新で、次の情報源が続けて取得に失敗しています。",
-        "失敗中の情報源は以前のデータを残したままなので、新しい公演が追加されていません。",
-        "",
-        "| 情報源 | 連続失敗 | 最後に成功した日 | 直近のエラー |",
-        "|---|---|---|---|",
-    ]
-    for label, h in failing:
-        err = str(diagnostics[label].get("error") or "").replace("|", "/")
-        lines.append(f"| {label} | {h['fail_streak']}日 | {h['last_ok'] or '不明'} | {err} |")
+    lines = []
+    if failing:
+        lines += [
+            "東海お笑いライブ帳の自動更新で、次の情報源が続けて取得に失敗しています。",
+            "失敗中の情報源は以前のデータを残したままなので、新しい公演が追加されていません。",
+            "",
+            "| 情報源 | 連続失敗 | 最後に成功した日 | 直近のエラー |",
+            "|---|---|---|---|",
+        ]
+        for label, h in failing:
+            err = str(diagnostics[label].get("error") or "").replace("|", "/")
+            lines.append(f"| {label} | {h['fail_streak']}日 | {h['last_ok'] or '不明'} | {err} |")
+        lines.append("")
+    for label, m, age in stale_manual:
+        lines += [
+            f"{label}の手動更新から{age}日たちました（前回 {m['date']}・{m['count']}件）。",
+            f"Claudeに「{label}を更新して」と頼むと、PCのブラウザで読み取って反映します。",
+            "",
+        ]
     lines += [
         "",
         f"確認日: {today}",
         "",
-        "このIssueは全ての情報源が復旧すると自動で閉じられます。"
+        "このIssueは全ての情報源が復旧する（手動更新分は更新される）と自動で閉じられます。"
         "詳しくはリポジトリの `data/scrape_status.json` を確認してください。",
     ]
     ALERT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")

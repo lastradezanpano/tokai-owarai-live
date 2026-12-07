@@ -59,5 +59,11 @@
       "last_ok": null,
       "fail_streak": 12
     }
+  },
+  "manual": {
+    "FANY": {
+      "date": "2026-12-07",
+      "count": 35
+    }
   }
 }
