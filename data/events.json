@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-08",
-  "last_updated_note": "FANYチケットを手動で更新（2026-12-08取得）",
+  "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
     {
