@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07",
-  "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
+  "last_updated": "2026-12-08",
+  "last_updated_note": "FANYチケットを手動で更新（2026-12-08取得）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
     {
@@ -139,7 +139,7 @@
       "venue": "長円寺会館",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/77869/61633"
     },
@@ -149,7 +149,7 @@
       "venue": "長円寺会館",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/77868/61624"
     },
