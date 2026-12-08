@@ -12,9 +12,9 @@
       "error": null
     },
     "イープラス": {
-      "ok": true,
-      "count": 15,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "0件(bot対策等でブロックされた可能性)"
     },
     "名古屋よしもと": {
       "ok": true,
