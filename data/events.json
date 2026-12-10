@@ -1,18 +1,8 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-09",
-      "title": "ダイノジ・大谷とナゴよしの忘年会2026年を振り返る",
-      "venue": "MusicBarPerch",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/77441/61318"
-    },
     {
       "date": "2026-12-11",
       "title": "UDE-DA-MESHI",
