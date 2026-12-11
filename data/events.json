@@ -1,18 +1,8 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-12",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-11",
-      "title": "UDE-DA-MESHI",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74825/59313"
-    },
     {
       "date": "2026-12-12",
       "title": "アブナイ ヨセ全国ツアー2026「アブナイ ヨセin愛知」",
@@ -122,6 +112,16 @@
       "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/74832/59320"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "2026年名古屋よしもと大集合ライブ ～2時間SP～",
+      "venue": "長円寺会館",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-20.html"
     },
     {
       "date": "2026-12-26",
@@ -312,6 +312,26 @@
       "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76461/60737"
+    },
+    {
+      "date": "2027-01-21",
+      "title": "名駅ツーマンライブ「大王×イチゴ ネタとコーナーの回」",
+      "venue": "ミッドランドスクエアシネマ2 スクリーン8",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2026/12/960-3.html"
+    },
+    {
+      "date": "2027-01-21",
+      "title": "名駅ツーマンライブ「大王×イチゴ ネタとトークの回」",
+      "venue": "ミッドランドスクエアシネマ2 スクリーン8",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2026/12/960-4.html"
     },
     {
       "date": "2027-01-30",
