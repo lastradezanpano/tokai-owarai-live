@@ -1,48 +1,8 @@
 {
-  "last_updated": "2026-12-13",
-  "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
+  "last_updated": "2026-12-14",
+  "last_updated_note": "FANYチケットを手動で更新（2026-12-14取得）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-13",
-      "title": "UDE-DA-MESHI",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74825/59315"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "なごよしネクストメンバーコーナーライブ",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74827/59318"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "紅点・兄弟ツーマンライブ「まなか185」",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74826/59316"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "紅点・兄弟ツーマンライブ「まなか185」トークライブ",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74828/59317"
-    },
     {
       "date": "2026-12-15",
       "title": "よしもと名駅四丁目ライブ 東名阪交流SHOW",
@@ -95,13 +55,23 @@
     },
     {
       "date": "2026-12-26",
-      "title": "2026年名古屋よしもと大集合ライブ ～2時間SP～",
+      "title": "2026年名古屋よしもと大集合ライブ　～2時間SP～",
       "venue": "長円寺会館",
       "city": "",
       "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-20.html"
+      "status": "open",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78541/62047"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "HABATAKIライブin大須",
+      "venue": "大須演芸場",
+      "city": "",
+      "pref": "愛知",
+      "status": "open",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78676/62326"
     },
     {
       "date": "2026-12-26",
@@ -122,6 +92,36 @@
       "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/77868/61624"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "大須よしもとお笑いライブ～ネタとコーナーを楽しむライブ～",
+      "venue": "大須演芸場",
+      "city": "",
+      "pref": "愛知",
+      "status": "open",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78678/62329"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "大須よしもとお笑いライブ～ネタとトークを楽しむライブ～",
+      "venue": "大須演芸場",
+      "city": "",
+      "pref": "愛知",
+      "status": "open",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78679/62327"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "大須よしもと大忘年会",
+      "venue": "大須演芸場",
+      "city": "",
+      "pref": "愛知",
+      "status": "open",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78680/62328"
     },
     {
       "date": "2026-12-27",
@@ -169,9 +169,9 @@
       "venue": "イオンシネマ東員",
       "city": "",
       "pref": "三重",
-      "status": "closed",
+      "status": "soon",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76451/60706"
+      "url": "https://ticket.fany.lol/reception/76454/60706"
     },
     {
       "date": "2026-12-30",
@@ -179,9 +179,9 @@
       "venue": "イオンシネマ東員",
       "city": "",
       "pref": "三重",
-      "status": "closed",
+      "status": "soon",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76451/60729"
+      "url": "https://ticket.fany.lol/reception/76454/60729"
     },
     {
       "date": "2026-12-30",
@@ -189,9 +189,9 @@
       "venue": "イオンシネマワンダー",
       "city": "",
       "pref": "愛知",
-      "status": "closed",
+      "status": "soon",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76451/60703"
+      "url": "https://ticket.fany.lol/reception/76454/60703"
     },
     {
       "date": "2026-12-30",
@@ -199,9 +199,9 @@
       "venue": "イオンシネマ名古屋茶屋",
       "city": "",
       "pref": "愛知",
-      "status": "closed",
+      "status": "soon",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76451/60704"
+      "url": "https://ticket.fany.lol/reception/76454/60704"
     },
     {
       "date": "2026-12-30",
@@ -209,9 +209,9 @@
       "venue": "イオンシネマ豊川",
       "city": "",
       "pref": "愛知",
-      "status": "closed",
+      "status": "soon",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76451/60705"
+      "url": "https://ticket.fany.lol/reception/76454/60705"
     },
     {
       "date": "2026-12-30",
@@ -219,9 +219,9 @@
       "venue": "イオンシネマ名古屋茶屋",
       "city": "",
       "pref": "愛知",
-      "status": "closed",
+      "status": "soon",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76451/60727"
+      "url": "https://ticket.fany.lol/reception/76454/60727"
     },
     {
       "date": "2026-12-30",
@@ -229,9 +229,9 @@
       "venue": "イオンシネマ岡崎",
       "city": "",
       "pref": "愛知",
-      "status": "closed",
+      "status": "soon",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76451/60728"
+      "url": "https://ticket.fany.lol/reception/76454/60728"
     },
     {
       "date": "2027-01-08",
@@ -296,22 +296,22 @@
     {
       "date": "2027-01-21",
       "title": "名駅ツーマンライブ「大王×イチゴ ネタとコーナーの回」",
-      "venue": "ミッドランドスクエアシネマ2 スクリーン8",
+      "venue": "ミッドランドスクエアシネマ２スクリーン８",
       "city": "",
       "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/960-3.html"
+      "status": "soon",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78392/62021"
     },
     {
       "date": "2027-01-21",
       "title": "名駅ツーマンライブ「大王×イチゴ ネタとトークの回」",
-      "venue": "ミッドランドスクエアシネマ2 スクリーン8",
+      "venue": "ミッドランドスクエアシネマ２スクリーン８",
       "city": "",
       "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/960-4.html"
+      "status": "soon",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78412/62030"
     },
     {
       "date": "2027-01-30",
