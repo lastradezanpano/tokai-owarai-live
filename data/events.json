@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
@@ -232,6 +232,76 @@
       "status": "open",
       "src": "eplus_aichi",
       "url": "https://eplus.jp/sf/detail/4579460001-P0030001P021001"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "UDE-DA-MESHI～漫才・コント・ピン芸・モノマネ・パフォーマンス・なんで...（17:15開演）",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/ude-da-meshi-3.html"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "UDE-DA-MESHI～漫才・コント・ピン芸・モノマネ・パフォーマンス・なんで...（19:00開演）",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/ude-da-meshi-4.html"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "なごよしネクストバトル",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/ude-da-meshi-1.html"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "世界の国さん",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/ude-da-meshi-2.html"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "名古屋よしもと新春ライブ",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/ude-da-meshi.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "ネクストメンバーコーナーライブ",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/shizuka.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "紅点・マーティー ツーマンライブ『紅ティー』",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/shizuka-1.html"
     },
     {
       "date": "2027-01-11",

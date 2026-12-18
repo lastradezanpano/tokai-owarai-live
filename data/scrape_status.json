@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17",
+  "checked_at": "2026-12-18",
   "sources": {
     "FANY": {
       "ok": false,
@@ -12,13 +12,13 @@
       "error": null
     },
     "イープラス": {
-      "ok": true,
-      "count": 3,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "0件(bot対策等でブロックされた可能性)"
     },
     "名古屋よしもと": {
       "ok": true,
-      "count": 10,
+      "count": 17,
       "error": null
     },
     "よしもとライブ": {
@@ -33,33 +33,31 @@
       "error": "自動化を断念(2026-09-29): net::ERR_HTTP2_PROTOCOL_ERRORが解消せずIPブロックと判断。詳細はSETUP.md参照"
     }
   },
-  "merged_due_to_drop": [
-    "eplus_aichi: 前回8件→今回0件"
-  ],
+  "merged_due_to_drop": [],
   "history": {
     "FANY": {
       "last_ok": "2026-10-21",
-      "fail_streak": 54
+      "fail_streak": 55
     },
     "バス比較なび": {
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "fail_streak": 0
     },
     "イープラス": {
       "last_ok": "2026-12-17",
-      "fail_streak": 0
+      "fail_streak": 1
     },
     "名古屋よしもと": {
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "fail_streak": 0
     },
     "よしもとライブ": {
-      "last_ok": "2026-12-17",
+      "last_ok": "2026-12-18",
       "fail_streak": 0
     },
     "ローソンチケット": {
       "last_ok": null,
-      "fail_streak": 20
+      "fail_streak": 21
     }
   },
   "manual": {
