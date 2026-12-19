@@ -1,18 +1,8 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-18",
-      "title": "バッテリィズ寺家の三重おいない百景年末SPライブ",
-      "venue": "アスト津 アストホール",
-      "city": "",
-      "pref": "三重",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/73192/58224"
-    },
     {
       "date": "2026-12-20",
       "title": "なごよしチャレンジバトル",
@@ -285,6 +275,26 @@
     },
     {
       "date": "2027-01-10",
+      "title": "UDE-DA-MESHI～漫才・コント・ピン芸・モノマネ・パフォーマンス・なんで...",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/ude-da-meshi-5.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "いちから －ものまね編－",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/shizuka-2.html"
+    },
+    {
+      "date": "2027-01-10",
       "title": "ネクストメンバーコーナーライブ",
       "venue": "静かの海",
       "city": "",
@@ -312,6 +322,56 @@
       "status": "open",
       "src": "eplus_mie",
       "url": "https://eplus.jp/sf/detail/2660340001-P0030045P021002"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "なごよしツーマン",
+      "venue": "鶴舞MusicBarPerch",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/Perch-1.html"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "なごよし新ネタ学校 ～テーマ：童話～",
+      "venue": "鶴舞MusicBarPerch",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2026/12/Perch.html"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "ペニ大学赤本",
+      "venue": "鶴舞MusicBarPerch",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/Perch.html"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "ポニー福元 単独ライブ Happy New PONY",
+      "venue": "鶴舞MusicBarPerch",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/Perch-2.html"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "UDE-DA-MESHI～漫才・コント・ピン芸・モノマネ・パフォーマンス・なんで...",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/ude-da-meshi-6.html"
     },
     {
       "date": "2027-01-16",
@@ -374,6 +434,56 @@
       "url": "https://ticket.fany.lol/reception/78412/62030"
     },
     {
+      "date": "2027-01-24",
+      "title": "紅点×あなたとネ ～鷹森のクイズ～",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/shizuka-4.html"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "紅点・あなたとネ ツーマンライブ『紅点とネ』",
+      "venue": "静かの海",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/shizuka-3.html"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "VSなごよし",
+      "venue": "長円寺会館",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/choenji-3.html"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "コーナーしゃち",
+      "venue": "長円寺会館",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/choenji-2.html"
+    },
+    {
+      "date": "2027-01-30",
+      "title": "ネタしゃち寄席",
+      "venue": "長円寺会館",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/choenji-1.html"
+    },
+    {
       "date": "2027-01-30",
       "title": "先着 THE 柳沢慎吾劇場 日本列島大捜査網 ★ ROCK45TOUR",
       "venue": "Niterra日本特殊陶業市民会館ビレッジホール",
@@ -414,6 +524,16 @@
       "url": "https://ticket.fany.lol/reception/51131/43106"
     },
     {
+      "date": "2027-01-31",
+      "title": "名古屋よしもとシルバー劇団 第2回公演「結婚式レッスン」",
+      "venue": "長円寺会館",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/choenji.html"
+    },
+    {
       "date": "2027-02-06",
       "title": "ゾゾッとTOWNライブ2027ツアーin愛知",
       "venue": "東別院テラスホール",
@@ -452,6 +572,16 @@
       "status": "unknown",
       "src": "bushikaku_chubu",
       "url": "https://www.bushikaku.net/expedition/play/show/detail/453343-0002/453343-0002/"
+    },
+    {
+      "date": "2027-02-27",
+      "title": "くまだまさしと名古屋芸人",
+      "venue": "長円寺会館",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-21.html"
     },
     {
       "date": "2027-02-27",
