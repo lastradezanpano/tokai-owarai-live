@@ -14,7 +14,10 @@
     "イープラス": {
       "ok": true,
       "count": 11,
-      "error": null
+      "error": null,
+      "failed_prefs": {
+        "gifu": "EplusBusyError: gifu: 混雑ページ(503)が3回続いた"
+      }
     },
     "名古屋よしもと": {
       "ok": true,
