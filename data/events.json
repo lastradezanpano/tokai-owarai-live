@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-20",
-  "last_updated_note": "FANYチケットを手動で更新（2026-12-20取得）",
+  "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
     {
@@ -625,23 +625,23 @@
     },
     {
       "date": "2027-03-13",
-      "title": "抽選 清水ミチコ",
-      "venue": "愛知県芸術劇場 大ホール",
+      "title": "清水ミチコ",
+      "venue": "愛知県芸術劇場大ホール",
       "city": "",
       "pref": "愛知",
-      "status": "open",
-      "src": "eplus_aichi",
-      "url": "https://eplus.jp/sf/detail/0084810001-P0030397P021001"
+      "status": "unknown",
+      "src": "bushikaku_chubu",
+      "url": "https://www.bushikaku.net/expedition/concert/show/detail/008481-0001/008481-0397/"
     },
     {
       "date": "2027-03-14",
-      "title": "抽選 清水ミチコ",
-      "venue": "愛知県芸術劇場 大ホール",
+      "title": "清水ミチコ",
+      "venue": "愛知県芸術劇場大ホール",
       "city": "",
       "pref": "愛知",
-      "status": "open",
-      "src": "eplus_aichi",
-      "url": "https://eplus.jp/sf/detail/0084810001-P0030384P021001"
+      "status": "unknown",
+      "src": "bushikaku_chubu",
+      "url": "https://www.bushikaku.net/expedition/concert/show/detail/008481-0001/008481-0384/"
     },
     {
       "date": "2027-04-24",
