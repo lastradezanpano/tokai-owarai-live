@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -254,11 +255,35 @@ def _eplus_wait_until_loaded(page) -> None:
             break
 
 
+class EplusBusyError(RuntimeError):
+    """イープラスが「混雑のお知らせ」(HTTP 503)ページを返し続けたときの例外。"""
+
+
+# イープラスは時々「混雑のお知らせ／多数のユーザーが接続中です」という
+# 混雑ページ(HTTP 503)を返す。ユーザーのPCの普通のブラウザでも起き、
+# 時間をおくと正常に表示される(2026-12-20に確認)。以前はこのページを
+# 「公演0件」と誤って扱い、愛知分が0件になる日があった。
+EPLUS_BUSY_MARKERS = ("混雑のお知らせ", "多数のユーザーが接続中です")
+EPLUS_RETRY_WAITS = (60, 120)  # 混雑時は60秒→120秒待って再試行(計3回)
+
+
+def _eplus_is_busy(html: str) -> bool:
+    return any(marker in html for marker in EPLUS_BUSY_MARKERS)
+
+
 def fetch_eplus(pref_slug: str) -> list[dict]:
     url = f"https://eplus.jp/sf/play/comedy/{pref_slug}"
     html = _get_browser_html(url, _eplus_wait_until_loaded)
     if html is None:
         return []
+    for wait in EPLUS_RETRY_WAITS:
+        if not _eplus_is_busy(html):
+            break
+        print(f"[warn] イープラス({pref_slug}): 混雑ページ(503)のため{wait}秒後に再試行")
+        time.sleep(wait)
+        html = _get_browser_html(url, _eplus_wait_until_loaded) or ""
+    if _eplus_is_busy(html):
+        raise EplusBusyError(f"{pref_slug}: 混雑ページ(503)が3回続いた")
     results = []
     for match in EPLUS_ITEM_RE.finditer(html):
         href, body = match.group(1), match.group(2)
@@ -740,12 +765,22 @@ def main() -> None:
         return out
 
     def fetch_eplus_all() -> list[dict]:
+        # 県ごとに取得し、混雑などで失敗した県は eplus_failed に記録して
+        # その県の既存データだけを残す(他の県の取得結果は反映する)。
         out = []
         for slug, pref in EPLUS_PREFS.items():
-            for raw in fetch_eplus(slug):
+            try:
+                raws = fetch_eplus(slug)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[warn] イープラス({slug})の取得に失敗: {exc!r}")
+                eplus_failed[slug] = f"{type(exc).__name__}: {exc}"
+                continue
+            for raw in raws:
                 event = normalize_eplus(raw, pref)
                 if event and event["date"] >= today:
                     out.append(event)
+        if len(eplus_failed) == len(EPLUS_PREFS):
+            raise RuntimeError("全県で取得失敗: " + " / ".join(eplus_failed.values()))
         return out
 
     def fetch_ltike_all() -> list[dict]:
@@ -762,6 +797,7 @@ def main() -> None:
         return events
 
     ylive_unparsed = [0]
+    eplus_failed: dict[str, str] = {}
     diagnostics: dict[str, dict] = {}
     fany_events, fany_ok = _run_source("FANY", fetch_fany_all, diagnostics)
     bushikaku_events, bushikaku_ok = _run_source("バス比較なび", fetch_bushikaku_all, diagnostics)
@@ -808,7 +844,11 @@ def main() -> None:
     if bushikaku_ok:
         replaced_sources.add("bushikaku_chubu")
     if eplus_ok:
-        replaced_sources.update({"eplus_aichi", "eplus_gifu", "eplus_mie"})
+        replaced_sources.update(
+            f"eplus_{slug}" for slug in EPLUS_PREFS if slug not in eplus_failed
+        )
+        if eplus_failed:
+            diagnostics["イープラス"]["failed_prefs"] = eplus_failed
     if nagoya_ok:
         replaced_sources.add("nagoya_yoshimoto")
     if ylive_ok:

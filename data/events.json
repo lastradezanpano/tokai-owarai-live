@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19",
-  "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
+  "last_updated": "2026-12-20",
+  "last_updated_note": "FANYチケットを手動で更新（2026-12-20取得）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
     {
@@ -9,7 +9,7 @@
       "venue": "静かの海",
       "city": "",
       "pref": "愛知",
-      "status": "open",
+      "status": "closed",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/74831/59321"
     },
@@ -19,7 +19,7 @@
       "venue": "静かの海",
       "city": "",
       "pref": "愛知",
-      "status": "open",
+      "status": "closed",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/74833/59319"
     },
@@ -29,7 +29,7 @@
       "venue": "静かの海",
       "city": "",
       "pref": "愛知",
-      "status": "open",
+      "status": "closed",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/74832/59320"
     },
@@ -149,7 +149,7 @@
       "venue": "イオンシネマ東員",
       "city": "",
       "pref": "三重",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76454/60706"
     },
@@ -159,7 +159,7 @@
       "venue": "イオンシネマ東員",
       "city": "",
       "pref": "三重",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76454/60729"
     },
@@ -169,7 +169,7 @@
       "venue": "イオンシネマワンダー",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76454/60703"
     },
@@ -179,7 +179,7 @@
       "venue": "イオンシネマ名古屋茶屋",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76454/60704"
     },
@@ -189,7 +189,7 @@
       "venue": "イオンシネマ豊川",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76454/60705"
     },
@@ -199,7 +199,7 @@
       "venue": "イオンシネマ名古屋茶屋",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76454/60727"
     },
@@ -209,7 +209,7 @@
       "venue": "イオンシネマ岡崎",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/76454/60728"
     },
@@ -381,7 +381,7 @@
       "pref": "三重",
       "status": "open",
       "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74416/56731"
+      "url": "https://ticket.fany.lol/reception/71926/56731"
     },
     {
       "date": "2027-01-17",
@@ -564,6 +564,16 @@
       "url": "https://eplus.jp/sf/detail/4629470001-P0030001P021002"
     },
     {
+      "date": "2027-02-20",
+      "title": "伝説の喜劇作家・板尾いつぞう〜逆襲の王立劇場～",
+      "venue": "御園座",
+      "city": "",
+      "pref": "愛知",
+      "status": "soon",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/79646/63257"
+    },
+    {
       "date": "2027-02-23",
       "title": "神奈月&ミラクルひかる",
       "venue": "クラギ文化ホール",
@@ -579,9 +589,9 @@
       "venue": "長円寺会館",
       "city": "",
       "pref": "愛知",
-      "status": "unknown",
-      "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/ude-da-meshi-21.html"
+      "status": "open",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/78835/62461"
     },
     {
       "date": "2027-02-27",
