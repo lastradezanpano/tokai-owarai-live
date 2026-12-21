@@ -1,38 +1,8 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-20",
-      "title": "なごよしチャレンジバトル",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "closed",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74831/59321"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "冬の若手大集合ライブ",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "closed",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74833/59319"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "鷹森の弟子募集ライブ",
-      "venue": "静かの海",
-      "city": "",
-      "pref": "愛知",
-      "status": "closed",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74832/59320"
-    },
     {
       "date": "2026-12-26",
       "title": "2026年名古屋よしもと大集合ライブ　～2時間SP～",
