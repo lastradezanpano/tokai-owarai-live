@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21",
-  "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
+  "last_updated": "2026-12-22",
+  "last_updated_note": "FANYチケットを手動で更新（2026-12-22取得）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
     {
@@ -389,7 +389,7 @@
       "venue": "ミッドランドスクエアシネマ２スクリーン８",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/78392/62021"
     },
@@ -399,7 +399,7 @@
       "venue": "ミッドランドスクエアシネマ２スクリーン８",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/78412/62030"
     },
@@ -539,7 +539,7 @@
       "venue": "御園座",
       "city": "",
       "pref": "愛知",
-      "status": "soon",
+      "status": "open",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/79646/63257"
     },
@@ -552,6 +552,26 @@
       "status": "unknown",
       "src": "bushikaku_chubu",
       "url": "https://www.bushikaku.net/expedition/play/show/detail/453343-0002/453343-0002/"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "吉本新喜劇アキのアフタートークライブ",
+      "venue": "万松寺　白龍ホール",
+      "city": "",
+      "pref": "愛知",
+      "status": "soon",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/79762/63305"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "吉本新喜劇アキの！みんなでラジオ新喜劇を作ってくれたら・・・",
+      "venue": "万松寺　白龍ホール",
+      "city": "",
+      "pref": "愛知",
+      "status": "soon",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/79750/63271"
     },
     {
       "date": "2027-02-27",
@@ -612,6 +632,16 @@
       "status": "unknown",
       "src": "bushikaku_chubu",
       "url": "https://www.bushikaku.net/expedition/concert/show/detail/008481-0001/008481-0384/"
+    },
+    {
+      "date": "2027-03-20",
+      "title": "山里亮太の140 岐阜公演～黄金の信長～",
+      "venue": "じゅうろくプラザ　ホール",
+      "city": "",
+      "pref": "岐阜",
+      "status": "soon",
+      "src": "fany_ticket",
+      "url": "https://ticket.fany.lol/reception/79650/63259"
     },
     {
       "date": "2027-04-24",
