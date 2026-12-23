@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
@@ -311,7 +311,7 @@
       "pref": "愛知",
       "status": "unknown",
       "src": "nagoya_yoshimoto",
-      "url": "https://nagoya.yoshimoto.co.jp/2026/12/Perch.html"
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/Perch-3.html"
     },
     {
       "date": "2027-01-11",
@@ -422,6 +422,16 @@
       "status": "unknown",
       "src": "nagoya_yoshimoto",
       "url": "https://nagoya.yoshimoto.co.jp/2027/01/shizuka-3.html"
+    },
+    {
+      "date": "2027-01-29",
+      "title": "よしもと名駅四丁目ライブ 東名阪交流SHOW",
+      "venue": "ミッドランドスクエアシネマ2 スクリーン8",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/01/tomeihan.html"
     },
     {
       "date": "2027-01-30",
@@ -552,6 +562,16 @@
       "status": "unknown",
       "src": "bushikaku_chubu",
       "url": "https://www.bushikaku.net/expedition/play/show/detail/453343-0002/453343-0002/"
+    },
+    {
+      "date": "2027-02-24",
+      "title": "大ダイノジの大大須大大大寄席",
+      "venue": "長円寺会館",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "nagoya_yoshimoto",
+      "url": "https://nagoya.yoshimoto.co.jp/2027/02/osu.html"
     },
     {
       "date": "2027-02-25",
