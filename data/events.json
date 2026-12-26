@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
@@ -662,6 +662,36 @@
       "status": "soon",
       "src": "fany_ticket",
       "url": "https://ticket.fany.lol/reception/79650/63259"
+    },
+    {
+      "date": "2027-03-22",
+      "title": "M-1グランプリ2026 スペシャルツアー",
+      "venue": "①開場12:15／開演13:00",
+      "city": "",
+      "pref": "岐阜",
+      "status": "unknown",
+      "src": "yoshimoto_live",
+      "url": "https://live.yoshimoto.co.jp/live/live-34473/"
+    },
+    {
+      "date": "2027-03-26",
+      "title": "M-1グランプリ2026 スペシャルツアー",
+      "venue": "①開場15:45／開演16:30",
+      "city": "",
+      "pref": "愛知",
+      "status": "unknown",
+      "src": "yoshimoto_live",
+      "url": "https://live.yoshimoto.co.jp/live/live-34473/"
+    },
+    {
+      "date": "2027-04-11",
+      "title": "M-1グランプリ2026 スペシャルツアー",
+      "venue": "①開場12:15／開演13:00",
+      "city": "",
+      "pref": "三重",
+      "status": "unknown",
+      "src": "yoshimoto_live",
+      "url": "https://live.yoshimoto.co.jp/live/live-34473/"
     },
     {
       "date": "2027-04-24",

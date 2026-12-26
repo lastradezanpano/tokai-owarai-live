@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25",
+  "checked_at": "2026-12-26",
   "sources": {
     "FANY": {
       "ok": false,
@@ -14,7 +14,10 @@
     "イープラス": {
       "ok": true,
       "count": 12,
-      "error": null
+      "error": null,
+      "failed_prefs": {
+        "gifu": "EplusBusyError: gifu: 混雑ページ(503)が3回続いた"
+      }
     },
     "名古屋よしもと": {
       "ok": true,
@@ -23,7 +26,7 @@
     },
     "よしもとライブ": {
       "ok": true,
-      "count": 3,
+      "count": 6,
       "error": null,
       "unparsed_pages": 1
     },
@@ -37,27 +40,27 @@
   "history": {
     "FANY": {
       "last_ok": "2026-10-21",
-      "fail_streak": 62
+      "fail_streak": 63
     },
     "バス比較なび": {
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "fail_streak": 0
     },
     "イープラス": {
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "fail_streak": 0
     },
     "名古屋よしもと": {
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "fail_streak": 0
     },
     "よしもとライブ": {
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "fail_streak": 0
     },
     "ローソンチケット": {
       "last_ok": null,
-      "fail_streak": 28
+      "fail_streak": 29
     }
   },
   "manual": {
