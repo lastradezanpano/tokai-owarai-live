@@ -1,78 +1,8 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-26",
-      "title": "2026年名古屋よしもと大集合ライブ　～2時間SP～",
-      "venue": "長円寺会館",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/78541/62047"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "HABATAKIライブin大須",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/78676/62326"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "VSなごよし",
-      "venue": "長円寺会館",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/77869/61633"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "ネタとコーナーしゃち",
-      "venue": "長円寺会館",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/77868/61624"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "大須よしもとお笑いライブ～ネタとコーナーを楽しむライブ～",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/78678/62329"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "大須よしもとお笑いライブ～ネタとトークを楽しむライブ～",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/78679/62327"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "大須よしもと大忘年会",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/78680/62328"
-    },
     {
       "date": "2026-12-27",
       "title": "「ジョックロックと例えば炎」・・・",
