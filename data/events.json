@@ -1,48 +1,8 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-27",
-      "title": "「ジョックロックと例えば炎」・・・",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/73838/58576"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "スーパーマラドーナの漫才浪漫飛行",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74735/59386"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "年の瀬よしもと寄席in大須",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/74919/59476"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "絆is Power～同期漫才師集結～",
-      "venue": "大須演芸場",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/73760/58502"
-    },
     {
       "date": "2026-12-30",
       "title": "『DAIBAKUSHOW 2026』　第一部　ライブビューイング",
