@@ -1,78 +1,8 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "last_updated_note": "GitHub ActionsでFANY・バス比較なび・イープラス・名古屋よしもと・よしもとライブと既存確認済み情報を更新（一部ソースは取得失敗のため既存データを維持）",
   "artifact_url": "https://claude.ai/artifact/5saz5d5CVZmiU6VrCUBWmu",
   "events": [
-    {
-      "date": "2026-12-30",
-      "title": "『DAIBAKUSHOW 2026』　第一部　ライブビューイング",
-      "venue": "イオンシネマ東員",
-      "city": "",
-      "pref": "三重",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76454/60706"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
-      "venue": "イオンシネマ東員",
-      "city": "",
-      "pref": "三重",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76454/60729"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "『DAIBAKUSHOW 2026』　第一部　ライブビューイング",
-      "venue": "イオンシネマワンダー",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76454/60703"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "『DAIBAKUSHOW 2026』　第一部　ライブビューイング",
-      "venue": "イオンシネマ名古屋茶屋",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76454/60704"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "『DAIBAKUSHOW 2026』　第一部　ライブビューイング",
-      "venue": "イオンシネマ豊川",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76454/60705"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
-      "venue": "イオンシネマ名古屋茶屋",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76454/60727"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "『DAIBAKUSHOW 2026』　第二部　ライブビューイング",
-      "venue": "イオンシネマ岡崎",
-      "city": "",
-      "pref": "愛知",
-      "status": "open",
-      "src": "fany_ticket",
-      "url": "https://ticket.fany.lol/reception/76454/60728"
-    },
     {
       "date": "2027-01-08",
       "title": "先着 最強!ものまねフェスin名古屋 ビューティーこくぶ×ミラクルひかる×荒牧陽子×エハラマサヒロ",
